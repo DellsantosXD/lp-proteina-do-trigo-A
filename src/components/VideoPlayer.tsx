@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 
 export default function VideoPlayer() {
-  const [videoSrcs, setVideoSrcs] = useState<{ webm: string; mp4: string } | null>(null);
+  const [videoSrcs, setVideoSrcs] = useState<{ mp4: string } | null>(null);
   const [isVideoLoaded, setIsVideoLoaded] = useState(false);
   const videoRef = useRef<HTMLVideoElement>(null);
 
@@ -19,8 +19,7 @@ export default function VideoPlayer() {
       const scheduleTask = window.requestIdleCallback || ((cb: () => void) => setTimeout(cb, 1500));
       scheduleTask(() => {
         setVideoSrcs({
-          webm: '/videos/pro-filler-video-mobile.webm',
-          mp4: '/videos/pro-filler-video.mp4'
+          mp4: '/videos/pro-filler-video-compatible.mp4'
         });
       }, { timeout: 3000 });
     };
@@ -87,7 +86,6 @@ export default function VideoPlayer() {
       >
         {videoSrcs && (
           <>
-            <source src={videoSrcs.webm} type="video/webm" />
             <source src={videoSrcs.mp4} type="video/mp4" />
           </>
         )}
