@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Reset Folicular · Boas-vindas</title>
+<meta name="description" content="Página de boas-vindas do Reset Folicular da Sweet Therapy: grupo, Manual de 30 dias, vídeos, calendário e guias num só lugar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Reset Folicular · Boas-vindas — padrão visual Sweet Therapy (paleta das LPs de bônus)
+   Textos e passos: exatamente como aprovados pela Cris (arquivo enviado pela Zaya). */
+:root{
+  color-scheme:light;
+  --cream:#FBF8F2;
+  --cream-2:#F7F0E6;
+  --card:#FFFDF8;
+  --ink:#2A211B;
+  --soft:#5B4F45;
+  --bordo:#6E1F2B;
+  --bordo-deep:#4E141C;
+  --wine:#5E1F26;
+  --tan:#DFC796;
+  --tan-deep:#B08D4F;
+  --line:#EADFCF;
+  --shadow:0 18px 40px -24px rgba(78,20,28,.35);
+  --ease:cubic-bezier(.22,.61,.21,1);
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 Poppins,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.12;text-wrap:balance;margin:0;color:var(--bordo)}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--tan-deep);outline-offset:3px;border-radius:6px}
+.band{padding:clamp(36px,6vw,72px) max(5vw,16px)}
+.wrap{max-width:760px;margin:0 auto}
+
+/* barra de progresso de leitura */
+.progress{position:fixed;inset:0 auto auto 0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--tan-deep),var(--tan));z-index:50}
+
+/* topo */
+.top{background:linear-gradient(90deg,var(--bordo-deep),var(--bordo) 55%,var(--bordo-deep));color:#F3E3CF;text-align:center;font-size:13px;padding:10px 16px;letter-spacing:.04em}
+
+/* hero */
+.hero{background:linear-gradient(180deg,var(--cream-2),var(--cream));position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-40% -20% auto auto;width:520px;height:520px;border-radius:50%;background:radial-gradient(closest-side,rgba(223,199,150,.35),transparent 70%);pointer-events:none}
+.hero .wrap{max-width:1080px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,56px);align-items:center;position:relative}
+.brand{font-size:13px;color:var(--tan-deep);font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin:0 0 16px}
+.hero h1{font-size:clamp(34px,5.2vw,50px);font-weight:600}
+.lead{font-size:17px;margin:18px 0 26px;max-width:34em;color:var(--ink)}
+.cta{position:relative;display:inline-flex;align-items:center;min-height:52px;padding:13px 28px;border-radius:999px;background:linear-gradient(180deg,var(--bordo),var(--bordo-deep));color:#FFFAF3;font-weight:600;text-decoration:none;box-shadow:0 14px 28px -14px rgba(78,20,28,.55);overflow:hidden;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.cta::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);transition:left .7s var(--ease)}
+.cta:hover{transform:translateY(-2px);box-shadow:0 20px 34px -14px rgba(78,20,28,.6)}
+.cta:hover::after{left:130%}
+.cta:active{transform:translateY(0) scale(.98)}
+.sig{margin-top:20px;font-size:14px;color:var(--soft)}
+.fol{background:#fff;border:1px solid var(--line);border-radius:22px;padding:14px;box-shadow:var(--shadow)}
+.fol img{display:block;width:100%;height:auto;border-radius:14px}
+.cap{font-size:13px;color:var(--soft);text-align:center;margin:8px 0 2px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.fol{max-width:420px;margin:0 auto;width:100%}}
+
+/* passos */
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 22px 84px;position:relative;box-shadow:0 10px 24px -20px rgba(78,20,28,.25);transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .4s var(--ease)}
+.step:hover{transform:translateY(-3px);border-color:var(--tan);box-shadow:0 20px 34px -20px rgba(78,20,28,.35)}
+.num{position:absolute;left:22px;top:22px;width:44px;height:44px;border-radius:12px;background:linear-gradient(180deg,var(--bordo),var(--bordo-deep));color:#FFFAF3;display:grid;place-items:center;font:600 20px "Playfair Display",serif;border:1.5px solid var(--tan-deep);box-shadow:0 8px 16px -8px rgba(78,20,28,.5)}
+.step h2{font-size:24px;font-weight:600}
+.step p{margin:8px 0 0}
+.when{font-size:13px;color:var(--tan-deep);font-weight:600;margin-top:4px!important;letter-spacing:.02em}
+.btn{display:inline-flex;align-items:center;min-height:44px;margin:14px 10px 0 0;padding:10px 18px;border-radius:999px;border:1.5px solid var(--bordo);color:var(--bordo);font-weight:500;text-decoration:none;background:#fff;transition:transform .3s var(--ease),background .3s var(--ease),color .3s var(--ease),box-shadow .3s var(--ease)}
+.btn:hover{transform:translateY(-2px);background:var(--cream-2);box-shadow:0 12px 22px -14px rgba(78,20,28,.45)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn.solid{background:linear-gradient(180deg,var(--bordo),var(--bordo-deep));border-color:var(--bordo-deep);color:#FFFAF3}
+.btn.solid:hover{background:linear-gradient(180deg,var(--wine),var(--bordo-deep))}
+@media(max-width:520px){.step{padding:76px 18px 20px}.num{left:18px;top:18px}}
+
+/* rotina */
+.rot{background:linear-gradient(160deg,var(--bordo) 0%,var(--bordo-deep) 100%);color:#F6E9DC}
+.rot h2{color:#FFFAF3}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+.cell{border:1px solid rgba(223,199,150,.4);border-radius:16px;padding:18px;background:rgba(255,250,243,.06);transition:transform .4s var(--ease),background .4s var(--ease)}
+.cell:hover{transform:translateY(-3px);background:rgba(255,250,243,.1)}
+.cell h3{font-size:19px;color:var(--tan);font-weight:600}
+.cell p{margin:6px 0 0;font-size:15px}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}}
+
+footer{background:var(--cream-2);padding:28px max(5vw,16px) 40px;text-align:center;font-size:13px;color:var(--soft)}
+
+/* animações de entrada */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;transform:none}
+.hero-in{opacity:0;transform:translateY(18px);animation:rise .9s var(--ease) forwards;animation-delay:var(--d,0s)}
+@keyframes rise{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal,.hero-in{opacity:1!important;transform:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<div class="top">Sweet Therapy · Reset Folicular</div>
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <p class="brand hero-in" style="--d:.05s">Seja bem-vinda</p>
+      <h1 class="hero-in" style="--d:.15s">Que bom ter você aqui. Seu cuidado começa hoje.</h1>
+      <p class="lead hero-in" style="--d:.25s">Separei tudo o que você precisa num só lugar. Siga os passos na ordem, um de cada vez. O primeiro é entrar no nosso grupo, onde eu e a minha equipe acompanhamos você.</p>
+      <a class="cta hero-in" style="--d:.35s" href="https://chat.whatsapp.com/GbyO8mbNzcX0Pq9Myxot3R">Entrar no grupo do Reset</a>
+      <p class="sig hero-in" style="--d:.45s">Com carinho, Cris Mendanha · tricologista</p>
+    </div>
+    <figure class="fol hero-in" style="margin:0;--d:.3s">
+      <img src="https://cdn.shopify.com/s/files/1/0885/2088/4535/files/semprot_75ff5b95-a0a6-4840-9371-96e2f0759f51.png?v=1781106125&amp;width=900" alt="Kit do Ritual Antiqueda Sweet Therapy: Shampoo Antioxidante Mineral, Sérum Fortalecedor e os Blends de óleos Alecrim e Patchouli" width="900" height="900" loading="eager">
+      <figcaption class="cap">O seu Ritual: Shampoo Antioxidante, Sérum Fortalecedor e os Blends Alecrim e Patchouli.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<main class="band">
+  <div class="wrap">
+    <h2 class="reveal" style="font-size:clamp(28px,4vw,36px)">Seu passo a passo</h2>
+    <p class="reveal" style="color:var(--soft);margin:8px 0 26px">Leva poucos minutos por dia. Se um dia escapar, tudo bem: é só seguir no dia seguinte.</p>
+    <ol class="steps">
+      <li class="step reveal" style="--d:0s"><span class="num">1</span>
+        <h2>Entre no grupo</h2><p class="when">Hoje</p>
+        <p>É lá que você tira dúvidas, recebe os lembretes e divide a sua evolução com as outras rainhas.</p>
+        <a class="btn solid" href="https://chat.whatsapp.com/GbyO8mbNzcX0Pq9Myxot3R">Entrar no grupo</a>
+      </li>
+      <li class="step reveal" style="--d:.08s"><span class="num">2</span>
+        <h2>Abra o seu Manual de 30 dias</h2><p class="when">Hoje, e um pouquinho todo dia</p>
+        <p>Cada dia tem um checklist do que fazer. A primeira semana é de preparação, enquanto o seu kit chega. Quando ele chegar, comece por uma boa lavagem com o Shampoo Antioxidante.</p>
+        <a class="btn solid" href="https://drive.google.com/file/d/1hcjntRMM8PJYdlX_-Qv8aticJTmYSPGH/view">Abrir o manual</a>
+      </li>
+      <li class="step reveal" style="--d:.08s"><span class="num">3</span>
+        <h2>Assista aos vídeos da Cris</h2><p class="when">Nos primeiros dias</p>
+        <p>Aprenda a massagem que você vai fazer todos os dias e entenda por que a constância é o que muda o resultado.</p>
+        <a class="btn" href="https://drive.google.com/file/d/1ClMojihzcbLNjxenlYcFUva18KFdpk35/view">Vídeo 1 · A massagem diária</a>
+        <a class="btn" href="https://drive.google.com/file/d/1zsHKrZXUVGTuediYNkEmRAPGCmoPKetY/view">Vídeo 2 · Mentalidade e constância</a>
+      </li>
+      <li class="step reveal" style="--d:.08s"><span class="num">4</span>
+        <h2>Guarde o seu calendário</h2><p class="when">Quando o kit chegar</p>
+        <p>Um exemplo de semana mostrando quando entra cada produto. Salve no celular e use como guia.</p>
+        <a class="btn" href="https://drive.google.com/file/d/1MRWNGsm_9yhhFi1h7JQR_4GZFP7MAMLF/view">Calendário de aplicação</a>
+      </li>
+      <li class="step reveal" style="--d:.08s"><span class="num">5</span>
+        <h2>Se quiser ir mais fundo</h2><p class="when">Sem pressa</p>
+        <p>Os guias completos, para entender a ciência por trás de cada etapa.</p>
+        <a class="btn" href="https://drive.google.com/file/d/1etTOzwfGorXAScdSe0lxDN_fj7-iOSxD/view">Guia do Reset Folicular</a>
+        <a class="btn" href="https://drive.google.com/file/d/1fuwQMhtBiTpYF5Y7FDjyR_Q5qp3P_Ovl/view">Cronograma da fibra</a>
+        <a class="btn" href="https://drive.google.com/file/d/1Vu4QgdxeEqIqrihIbGg5i29rLVKZzcHr/view">Semente de abóbora</a>
+      </li>
+    </ol>
+  </div>
+</main>
+
+<section class="band rot">
+  <div class="wrap">
+    <h2 class="reveal" style="font-size:clamp(26px,3.6vw,32px)">Sua rotina num olhar</h2>
+    <p class="reveal" style="margin:8px 0 0;color:#DFC796">Para consultar sempre que bater a dúvida.</p>
+    <div class="grid">
+      <div class="cell reveal" style="--d:0s"><h3>Toda noite</h3><p>5 minutos de massagem no couro, com a polpa dos dedos. Depois o Sérum no couro, massageando. Não enxágue.</p></div>
+      <div class="cell reveal" style="--d:.08s"><h3>2 dias na semana</h3><p>Um dia o Blend Alecrim, no outro o Patchouli. No couro, 5 minutos de massagem, deixe agir 30 minutos e lave com o Shampoo Antioxidante.</p></div>
+      <div class="cell reveal" style="--d:.16s"><h3>Nas outras lavagens</h3><p>Use a linha Sweet Moment. O Antioxidante fica só para os 2 dias de óleo, diluído 1 medida para 2 de água, só no couro.</p></div>
+      <div class="cell reveal" style="--d:.24s"><h3>1 vez na semana</h3><p>Máscara Sweet Moment ou Proteína do Trigo, só nos fios, 30 minutos, enxágue com água fria. Se tiver as duas, intercale.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>Material educativo. Não substitui a avaliação do seu tricologista ou médico. Os cosméticos cuidam do couro e do fio, e os resultados variam de pessoa para pessoa.<br>Sweet Therapy · Rigor de clínica, em casa</footer>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els = document.querySelectorAll('.reveal');
+  if (reduce || !('IntersectionObserver' in window)) {
+    els.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    els.forEach(function(el){ io.observe(el); });
+  }
+  var bar = document.getElementById('progress');
+  if (bar && !reduce) {
+    var ticking = false;
+    window.addEventListener('scroll', function(){
+      if (ticking) return; ticking = true;
+      requestAnimationFrame(function(){
+        var h = document.documentElement;
+        var max = h.scrollHeight - h.clientHeight;
+        bar.style.transform = 'scaleX(' + (max > 0 ? (h.scrollTop / max) : 0) + ')';
+        ticking = false;
+      });
+    }, { passive: true });
+  }
+})();
+</script>
+</body>
+</html>
